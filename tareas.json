@@ -49,12 +49,12 @@
       "clave": "xiv-la-templanza-revision-de-seguridad-donde-se-guarda-el-pa",
       "title": "XIV · La Templanza — revisión de seguridad: dónde se guarda el PAT de Azure",
       "carta": "XIV · La Templanza",
-      "status": "Todo",
+      "status": "In Progress",
       "prioridad": "Alta",
       "plataforma": "Android",
       "issue": "https://github.com/el-ermitanho/templanza-android/issues/1",
       "item": "PVTI_lAHOA2CL3s4BtqPZzhMvTtg",
-      "body": "Revisión de seguridad: verificar dónde y cómo se guarda el PAT de Azure DevOps que usa La Templanza.\n\n**Estado:** Todo · **Prioridad:** Alta\n**Siguiente:** localizar el almacenamiento del PAT y confirmar que queda cifrado/seguro."
+      "body": "Revisión de seguridad del PAT de Azure DevOps que usa La Templanza.\n\n**Estado:** In Progress · **Prioridad:** Alta\n\n**Hecho (3 dic):** auditoría sobre e382a21 (0.3.1). El PAT se guarda bien: AES-GCM 256 con llave del Android Keystore, sin respaldo, nunca en registros ni intents. Hallazgo principal (Media): la app aceptaba cualquier servidor como organización y reutilizaba el PAT guardado al cambiarla. Parche `templanza-0.3.2-seguridad.patch`: solo dev.azure.com / *.visualstudio.com, PAT de nuevo al cambiar de organización, teclado de contraseña y registro que oculta tokens. 57 pruebas OK.\n\n**Siguiente:** `git am` del parche en C:\\Git\\templanza-android, push, compilar 0.3.2 y probar en el Motorola (organización falsa → error; cambiar organización → pide PAT; la real sigue conectando).\n\n**Nota:** `claude/seguridad/templanza-2026-12-03.md`"
     },
     {
       "clave": "xvii-la-estrella-probar-0-4-0-noche-con-audifonos-casco-en-l",
@@ -311,7 +311,7 @@
     },
     {
       "clave": "el-hierofante-generar-y-auditar-11-libros-desde-cero-kiro",
-      "title": "El Hierofante - generar y auditar 11 libros 'desde cero' (Kiro)",
+      "title": "El Hierofante — generar y auditar 11 libros «desde cero» (Kiro)",
       "carta": "El Hierofante",
       "status": "Todo",
       "prioridad": "Media",
@@ -322,8 +322,8 @@
     },
     {
       "clave": "v-codelock-registrar-libros-desde-cero-con-preguntas-por-cap",
-      "title": "V CodeLock - registrar libros 'desde cero' con preguntas por capitulo/temario",
-      "carta": "V CodeLock",
+      "title": "V · CodeLock — registrar libros «desde cero» con preguntas por capítulo/temario",
+      "carta": "V · CodeLock",
       "status": "Todo",
       "prioridad": "Media",
       "plataforma": "Android",
@@ -333,8 +333,8 @@
     },
     {
       "clave": "0-el-mazo-ota-implementar-pipeline-de-auto-actualizacion-pil",
-      "title": "0 El Mazo - OTA: implementar pipeline de auto-actualizacion (piloto 1 app)",
-      "carta": "0 El Mazo",
+      "title": "0 · El Mazo — OTA: implementar pipeline de auto-actualización (piloto 1 app)",
+      "carta": "0 · El Mazo",
       "status": "In Progress",
       "prioridad": "Media",
       "plataforma": "Android",
@@ -344,8 +344,8 @@
     },
     {
       "clave": "xviii-la-luna-conectar-al-project-por-token-ver-actividad-es",
-      "title": "XVIII La Luna - conectar al Project por token (ver actividad/estatus)",
-      "carta": "XVIII La Luna",
+      "title": "XVIII · La Luna — conectar al Project por token (ver actividad/estatus)",
+      "carta": "XVIII · La Luna",
       "status": "Todo",
       "prioridad": "Baja",
       "plataforma": "Otros",
@@ -355,7 +355,7 @@
     },
     {
       "clave": "intermediario-celular-forma-de-accionar-ejecutar-en-el-motor",
-      "title": "Intermediario celular - forma de accionar/ejecutar en el Motorola",
+      "title": "Intermediario celular — forma de accionar/ejecutar en el Motorola",
       "carta": "Intermediario celular",
       "status": "Todo",
       "prioridad": "Media",
@@ -366,7 +366,7 @@
     },
     {
       "clave": "herramientas-ia-decidir-codex-zen-pal-para-delegar-trabajo",
-      "title": "Herramientas IA - decidir Codex / zen-PAL para delegar trabajo",
+      "title": "Herramientas IA — decidir Codex / zen-PAL para delegar trabajo",
       "carta": "Herramientas IA",
       "status": "In Progress",
       "prioridad": null,
@@ -377,7 +377,7 @@
     },
     {
       "clave": "v330-montar-ollama-ia-local-para-tareas-mecanicas",
-      "title": "V330 - montar Ollama (IA local) para tareas mecanicas",
+      "title": "V330 — montar Ollama (IA local) para tareas mecánicas",
       "carta": "V330",
       "status": "Todo",
       "prioridad": null,
