@@ -1,0 +1,28 @@
+{
+  "proyecto": { "owner": "el-ermitanho", "numero": 1, "id": "PVT_kwHOA2CL3s4BtqPZ" },
+  "campos": { "status": "Status", "prioridad": "Prioridad", "plataforma": "Plataforma" },
+  "tareas": [
+    {
+      "clave": "0-el-mazo-ota",
+      "title": "0 · El Mazo — OTA: implementar pipeline de auto-actualización",
+      "carta": "0 · El Mazo",
+      "prioridad": "Alta",
+      "plataforma": "Android",
+      "status": "In Progress",
+      "issue": null,
+      "item": "PVTI_(lo llena exportar)",
+      "body": "**Qué es:** ...\n**Estado:** ...\n**Siguiente:** ...\n**Nota:** claude/actualizaciones-ota.md"
+    },
+    {
+      "clave": "i-el-mago",
+      "title": "I · El Mago — ...",
+      "carta": "I · El Mago",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "status": "Todo",
+      "issue": "https://github.com/el-ermitanho/el-mago/issues/1",
+      "item": "PVTI_(lo llena exportar)",
+      "body": "..."
+    }
+  ]
+}
