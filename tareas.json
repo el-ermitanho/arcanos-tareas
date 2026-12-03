@@ -1,0 +1,390 @@
+{
+  "proyecto": {
+    "owner": "el-ermitanho",
+    "numero": 1,
+    "id": "PVT_kwHOA2CL3s4BtqPZ"
+  },
+  "campos": {
+    "status": "Status",
+    "prioridad": "Prioridad",
+    "plataforma": "Plataforma"
+  },
+  "opciones": {
+    "Status": [
+      "Todo",
+      "In Progress",
+      "Done"
+    ],
+    "Prioridad": [
+      "Alta",
+      "Media",
+      "Baja"
+    ],
+    "Plataforma": [
+      "Android",
+      "Windows",
+      "Android+Windows",
+      "Python",
+      ".NET",
+      "JS",
+      "CLI",
+      "VS Code",
+      "CI",
+      "Otros"
+    ]
+  },
+  "tareas": [
+    {
+      "clave": "i-el-mago-actualizar-pc-y-celular-al-protocolo-2-y-re-empare",
+      "title": "I · El Mago — actualizar PC y celular al protocolo 2 y re-emparejar",
+      "carta": "I · El Mago",
+      "status": "Todo",
+      "prioridad": "Alta",
+      "plataforma": "Android+Windows",
+      "issue": "https://github.com/el-ermitanho/el-mago/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvTrQ",
+      "body": "Actualizar el emparejamiento PC↔celular al protocolo 2 (canal cifrado + autenticación mutua) en ambos extremos y volver a emparejar.\n\n**Estado:** Todo · **Plataforma:** Android+Windows · **Prioridad:** Alta\n**Siguiente:** actualizar cliente PC y app, regenerar claves y re-emparejar.\n**Notas:** claude/seguridad/el-mago-2026-11-26.md"
+    },
+    {
+      "clave": "xiv-la-templanza-revision-de-seguridad-donde-se-guarda-el-pa",
+      "title": "XIV · La Templanza — revisión de seguridad: dónde se guarda el PAT de Azure",
+      "carta": "XIV · La Templanza",
+      "status": "Todo",
+      "prioridad": "Alta",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/templanza-android/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvTtg",
+      "body": "Revisión de seguridad: verificar dónde y cómo se guarda el PAT de Azure DevOps que usa La Templanza.\n\n**Estado:** Todo · **Prioridad:** Alta\n**Siguiente:** localizar el almacenamiento del PAT y confirmar que queda cifrado/seguro."
+    },
+    {
+      "clave": "xvii-la-estrella-probar-0-4-0-noche-con-audifonos-casco-en-l",
+      "title": "XVII · La Estrella — probar 0.4.0: noche con audífonos / casco en la moto",
+      "carta": "XVII · La Estrella",
+      "status": "In Progress",
+      "prioridad": "Alta",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/audionovel-android/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvTv8",
+      "body": "Probar la 0.4.0 en uso real: de noche, con audífonos / casco en la moto.\n\n**Estado:** In Progress · **Prioridad:** Alta\n**Siguiente:** sesión de prueba nocturna y anotar fallos.\n**Notas:** claude/la-estrella.md"
+    },
+    {
+      "clave": "xiv-la-templanza-pat-real-outlook-sincronizado",
+      "title": "XIV · La Templanza — PAT real + Outlook sincronizado",
+      "carta": "XIV · La Templanza",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/templanza-android/issues/2",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvTyY",
+      "body": "Cargar el PAT real y dejar Outlook sincronizado en La Templanza.\n\n**Estado:** Todo\n**Siguiente:** ingresar PAT y validar la sincronización."
+    },
+    {
+      "clave": "xvii-la-estrella-escritorio-probar-a4-prompt-con-gemini-real",
+      "title": "XVII · La Estrella (escritorio) — probar A4 (prompt) con Gemini real",
+      "carta": "XVII · La Estrella (escritorio)",
+      "status": "In Progress",
+      "prioridad": "Media",
+      "plataforma": "Python",
+      "issue": "https://github.com/el-ermitanho/audionovel-desktop/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvT1Q",
+      "body": "Probar el arreglo A4 (prompt) con Gemini real en la versión de escritorio.\n\n**Estado:** In Progress · **Plataforma:** Python\n**Notas:** claude/la-estrella.md (seguridad A1/A2/A4)."
+    },
+    {
+      "clave": "v-codelock-git-pull-compilar-banco-pruebas-desde-cero-e-inst",
+      "title": "V · CodeLock — git pull + compilar banco «Pruebas desde cero» e instalar",
+      "carta": "V · CodeLock",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Android+Windows",
+      "issue": "https://github.com/el-ermitanho/codelock-android/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvT5E",
+      "body": "git pull + compilar el banco «Pruebas desde cero» e instalar en el dispositivo.\n\n**Estado:** Todo · **Plataforma:** Android+Windows\n**Notas:** claude/codelock-libros.md, claude/pruebas-desde-cero.md"
+    },
+    {
+      "clave": "vi-los-enamorados-instalar-y-pulsar-vibrar-con-el-reloj",
+      "title": "VI · Los Enamorados — instalar y pulsar «Vibrar» con el reloj",
+      "carta": "VI · Los Enamorados",
+      "status": "In Progress",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/los-enamorados-android/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvT7c",
+      "body": "Instalar y probar el botón «Vibrar» con el reloj (Wear).\n\n**Estado:** In Progress\n**Notas:** claude/los-enamorados.md"
+    },
+    {
+      "clave": "ii-la-sacerdotisa-probar-con-app-de-banco-write-secure-setti",
+      "title": "II · La Sacerdotisa — probar con app de banco (WRITE_SECURE_SETTINGS)",
+      "carta": "II · La Sacerdotisa",
+      "status": "In Progress",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/sacerdotisa/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvT8s",
+      "body": "Probar con una app de banco el permiso WRITE_SECURE_SETTINGS.\n\n**Estado:** In Progress"
+    },
+    {
+      "clave": "iii-la-emperatriz-probar-en-el-celular-fase-2-sincronizacion",
+      "title": "III · La Emperatriz — probar en el celular; fase 2 (sincronización AWS)",
+      "carta": "III · La Emperatriz",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/emperatriz-android/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvT_E",
+      "body": "Probar en el celular; fase 2: sincronización con AWS.\n\n**Estado:** Todo"
+    },
+    {
+      "clave": "iv-el-emperador-probar-fase-2-medidas-con-arcore",
+      "title": "IV · El Emperador — probar; fase 2 medidas con ARCore",
+      "carta": "IV · El Emperador",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/emperador-android/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUBM",
+      "body": "Probar; fase 2: medidas con ARCore.\n\n**Estado:** Todo"
+    },
+    {
+      "clave": "xix-el-sol-mas-flujos-maestro-integrar-con-el-mundo",
+      "title": "XIX · El Sol — más flujos Maestro; integrar con El Mundo",
+      "carta": "XIX · El Sol",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "JS",
+      "issue": "https://github.com/el-ermitanho/el-sol/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUDk",
+      "body": "Más flujos Maestro; integrar con El Mundo.\n\n**Estado:** Todo · **Plataforma:** JS"
+    },
+    {
+      "clave": "xxi-el-mundo-docker-elmundo-emular-preparar-probar-con-el-tr",
+      "title": "XXI · El Mundo — Docker + elmundo emular --preparar; probar con El Transeúnte",
+      "carta": "XXI · El Mundo",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "CLI",
+      "issue": "https://github.com/el-ermitanho/el-mundo/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUFU",
+      "body": "Docker + `elmundo emular --preparar`; probar con El Transeúnte.\n\n**Estado:** Todo · **Plataforma:** CLI"
+    },
+    {
+      "clave": "argos-crear-repo-dotnet-build-test-primer-adaptador-de-porta",
+      "title": "Argos — crear repo, dotnet build/test, primer adaptador de portal",
+      "carta": "Argos",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": ".NET",
+      "issue": null,
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUHA",
+      "body": "Crear el repo de Argos, dotnet build/test, primer adaptador de portal.\n\n**Estado:** Todo (draft) · **Plataforma:** .NET\n**Notas:** claude/argos.md. Claude no crea repos: lo crea el usuario."
+    },
+    {
+      "clave": "argos-definir-primer-portal-canal-de-aviso-revisar-tos",
+      "title": "Argos — definir primer portal, canal de aviso, revisar ToS",
+      "carta": "Argos",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Otros",
+      "issue": null,
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUI0",
+      "body": "Definir el primer portal, el canal de aviso y revisar los ToS.\n\n**Estado:** Todo (draft)\n**Notas:** claude/argos.md"
+    },
+    {
+      "clave": "vii-el-carro-prueba-de-uso-real-gps-compartir-desde-maps-waz",
+      "title": "VII · El Carro — prueba de uso real (GPS, compartir desde Maps/Waze)",
+      "carta": "VII · El Carro",
+      "status": "In Progress",
+      "prioridad": "Baja",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/el-carro-android/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUKo",
+      "body": "Prueba de uso real: GPS, compartir desde Maps/Waze.\n\n**Estado:** In Progress"
+    },
+    {
+      "clave": "xi-la-justicia-prueba-real-en-el-pc-reconstruir-vsix-con-ico",
+      "title": "XI · La Justicia — prueba real en el PC; reconstruir .vsix con ícono nuevo",
+      "carta": "XI · La Justicia",
+      "status": "Todo",
+      "prioridad": "Baja",
+      "plataforma": "VS Code",
+      "issue": "https://github.com/el-ermitanho/justicia/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUMw",
+      "body": "Prueba real en el PC; reconstruir el .vsix con el ícono nuevo.\n\n**Estado:** Todo · **Plataforma:** VS Code"
+    },
+    {
+      "clave": "xx-el-juicio-medir-el-casco-t-com-con-la-app-y-revisar-el-re",
+      "title": "XX · El Juicio — medir el casco T-COM con la app y revisar el registro",
+      "carta": "XX · El Juicio",
+      "status": "Todo",
+      "prioridad": "Baja",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/miccheck-android/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUOc",
+      "body": "Medir el casco T-COM con la app y revisar el registro.\n\n**Estado:** Todo"
+    },
+    {
+      "clave": "0-el-mazo-uso-real-testtags-para-flujos-maestro",
+      "title": "0 · El Mazo — uso real; testTags para flujos Maestro",
+      "carta": "0 · El Mazo",
+      "status": "Todo",
+      "prioridad": "Baja",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/mazo-android/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUQc",
+      "body": "Uso real; agregar testTags para los flujos Maestro.\n\n**Estado:** Todo"
+    },
+    {
+      "clave": "x-la-rueda-nuevos-atajos-definir-cuales",
+      "title": "X · La Rueda — nuevos atajos (definir cuáles)",
+      "carta": "X · La Rueda",
+      "status": "Todo",
+      "prioridad": "Baja",
+      "plataforma": "Windows",
+      "issue": "https://github.com/el-ermitanho/girar-pantalla/issues/1",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUTA",
+      "body": "Definir e implementar nuevos atajos.\n\n**Estado:** Todo · **Plataforma:** Windows\n**Siguiente:** decidir cuáles."
+    },
+    {
+      "clave": "v-codelock-interruptor-de-activacion-mas-visible-bateria-sin",
+      "title": "V · CodeLock — interruptor de activación más visible; batería sin restricciones",
+      "carta": "V · CodeLock",
+      "status": "Todo",
+      "prioridad": "Baja",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/codelock-android/issues/2",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUVI",
+      "body": "Interruptor de activación más visible; batería sin restricciones.\n\n**Estado:** Todo"
+    },
+    {
+      "clave": "publicacion-open-vsx-16342-aprobacion-quitar-ovsx-pat",
+      "title": "Publicación — Open VSX #16342: aprobación → quitar OVSX_PAT",
+      "carta": "Publicación",
+      "status": "Todo",
+      "prioridad": "Baja",
+      "plataforma": "CI",
+      "issue": null,
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUWs",
+      "body": "Open VSX #16342: tras la aprobación, quitar OVSX_PAT.\n\n**Estado:** Todo (draft) · **Plataforma:** CI\n**Notas:** claude/publicar-extensiones.md"
+    },
+    {
+      "clave": "modo-ub-bat-crapper-dryer-mutator-en-c-git-probar-rutas-web",
+      "title": "modo-ub — .bat crapper/dryer/mutator en C:\\Git; probar _rutas_web",
+      "carta": "modo-ub",
+      "status": "Todo",
+      "prioridad": "Baja",
+      "plataforma": "Python",
+      "issue": null,
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUZQ",
+      "body": ".bat crapper/dryer/mutator en C:\\Git; probar _rutas_web.\n\n**Estado:** Todo (draft) · **Plataforma:** Python\n**Notas:** claude/ub-mode.md"
+    },
+    {
+      "clave": "xvii-la-estrella-modo-dormir-modulo-bluetooth-0-4-0",
+      "title": "XVII · La Estrella — modo dormir + módulo Bluetooth (0.4.0)",
+      "carta": "XVII · La Estrella",
+      "status": "Done",
+      "prioridad": "Alta",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/audionovel-android/issues/2",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUa4",
+      "body": "Modo dormir + módulo Bluetooth (0.4.0).\n\n**Estado:** Done ✅\n**Notas:** claude/la-estrella.md"
+    },
+    {
+      "clave": "i-el-mago-protocolo-2-canal-cifrado-y-autenticacion-mutua",
+      "title": "I · El Mago — protocolo 2: canal cifrado y autenticación mutua",
+      "carta": "I · El Mago",
+      "status": "Done",
+      "prioridad": "Alta",
+      "plataforma": "Android+Windows",
+      "issue": "https://github.com/el-ermitanho/el-mago/issues/2",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUdE",
+      "body": "Protocolo 2: canal cifrado y autenticación mutua.\n\n**Estado:** Done ✅ · **Plataforma:** Android+Windows\n**Notas:** claude/seguridad/el-mago-2026-11-26.md"
+    },
+    {
+      "clave": "xvii-la-estrella-escritorio-arreglos-de-seguridad-a1-a2-a4",
+      "title": "XVII · La Estrella (escritorio) — arreglos de seguridad A1/A2/A4",
+      "carta": "XVII · La Estrella (escritorio)",
+      "status": "Done",
+      "prioridad": "Alta",
+      "plataforma": "Python",
+      "issue": "https://github.com/el-ermitanho/audionovel-desktop/issues/2",
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUfc",
+      "body": "Arreglos de seguridad A1/A2/A4 (escritorio).\n\n**Estado:** Done ✅ · **Plataforma:** Python\n**Notas:** claude/la-estrella.md"
+    },
+    {
+      "clave": "el-hierofante-generar-y-auditar-11-libros-desde-cero-kiro",
+      "title": "El Hierofante - generar y auditar 11 libros 'desde cero' (Kiro)",
+      "carta": "El Hierofante",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Otros",
+      "issue": null,
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhNN8k0",
+      "body": "Generar y auditar 11 libros «desde cero» con Kiro: ciberseguridad, AWS serverless, TypeScript/Node, MySQL, IaC, observabilidad, Angular, arquitectura/distribuidos, Git, IA para devs, dominio financiero/factoring.\n\n**Estado:** Todo (draft)\n**Siguiente:** pedirlos a Kiro (.md/HTML) y auditar."
+    },
+    {
+      "clave": "v-codelock-registrar-libros-desde-cero-con-preguntas-por-cap",
+      "title": "V CodeLock - registrar libros 'desde cero' con preguntas por capitulo/temario",
+      "carta": "V CodeLock",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": null,
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhNN8oo",
+      "body": "Registrar los libros «desde cero» con preguntas por capítulo/temario.\n\n**Estado:** Todo (draft)\n**Notas:** claude/codelock-libros.md"
+    },
+    {
+      "clave": "0-el-mazo-ota-implementar-pipeline-de-auto-actualizacion-pil",
+      "title": "0 El Mazo - OTA: implementar pipeline de auto-actualizacion (piloto 1 app)",
+      "carta": "0 El Mazo",
+      "status": "In Progress",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": null,
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhNN8rI",
+      "body": "Implementar el pipeline de auto-actualización OTA (piloto 1 app = El Mazo).\n\n**Estado:** In Progress\n**Avance:** diseño + código entregados (ota-el-mazo.zip); llave de release creada.\n**Siguiente:** cargar los 5 secretos → integrar apk.yml → push → reinstalación única en el celular.\n**Notas:** claude/actualizaciones-ota.md, claude/ota-guia-por-app.md"
+    },
+    {
+      "clave": "xviii-la-luna-conectar-al-project-por-token-ver-actividad-es",
+      "title": "XVIII La Luna - conectar al Project por token (ver actividad/estatus)",
+      "carta": "XVIII La Luna",
+      "status": "Todo",
+      "prioridad": "Baja",
+      "plataforma": "Otros",
+      "issue": null,
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhNN8tQ",
+      "body": "Conectar La Luna al Project por token para ver actividad/estatus con hipervínculo.\n\n**Estado:** Todo (draft)\n**Notas:** claude/la-luna.md"
+    },
+    {
+      "clave": "intermediario-celular-forma-de-accionar-ejecutar-en-el-motor",
+      "title": "Intermediario celular - forma de accionar/ejecutar en el Motorola",
+      "carta": "Intermediario celular",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": null,
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhNN8vc",
+      "body": "Definir la forma de accionar/ejecutar en el Motorola (intermediario celular; serial ZY22KKQ9LD).\n\n**Estado:** Todo (draft)\n**Notas:** claude/intermediario-celular.md"
+    },
+    {
+      "clave": "herramientas-ia-decidir-codex-zen-pal-para-delegar-trabajo",
+      "title": "Herramientas IA - decidir Codex / zen-PAL para delegar trabajo",
+      "carta": "Herramientas IA",
+      "status": "In Progress",
+      "prioridad": null,
+      "plataforma": null,
+      "issue": null,
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhNN8yg",
+      "body": "Decidir Codex / zen-PAL para delegar trabajo.\n\n**Estado:** Todo (draft)\n**Notas:** claude/auditoria-ia-delegacion.md"
+    },
+    {
+      "clave": "v330-montar-ollama-ia-local-para-tareas-mecanicas",
+      "title": "V330 - montar Ollama (IA local) para tareas mecanicas",
+      "carta": "V330",
+      "status": "Todo",
+      "prioridad": null,
+      "plataforma": null,
+      "issue": null,
+      "item": "PVTI_lAHOA2CL3s4BtqPZzhNN81c",
+      "body": "Montar Ollama (IA local) en el portátil V330 para tareas mecánicas.\n\n**Estado:** Todo (draft) · **Plataforma:** Windows\n**Notas:** claude/inventario-equipos.md"
+    }
+  ]
+}
