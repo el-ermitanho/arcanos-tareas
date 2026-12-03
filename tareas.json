@@ -369,8 +369,8 @@
       "title": "Herramientas IA — decidir Codex / zen-PAL para delegar trabajo",
       "carta": "Herramientas IA",
       "status": "In Progress",
-      "prioridad": null,
-      "plataforma": null,
+      "prioridad": "Media",
+      "plataforma": "Otros",
       "issue": null,
       "item": "PVTI_lAHOA2CL3s4BtqPZzhNN8yg",
       "body": "Decidir Codex / zen-PAL para delegar trabajo.\n\n**Estado:** Todo (draft)\n**Notas:** claude/auditoria-ia-delegacion.md"
@@ -380,8 +380,8 @@
       "title": "V330 — montar Ollama (IA local) para tareas mecánicas",
       "carta": "V330",
       "status": "Todo",
-      "prioridad": null,
-      "plataforma": null,
+      "prioridad": "Baja",
+      "plataforma": "Windows",
       "issue": null,
       "item": "PVTI_lAHOA2CL3s4BtqPZzhNN81c",
       "body": "Montar Ollama (IA local) en el portátil V330 para tareas mecánicas.\n\n**Estado:** Todo (draft) · **Plataforma:** Windows\n**Notas:** claude/inventario-equipos.md"
