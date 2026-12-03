@@ -1,0 +1,90 @@
+# Plan B: tareas.json -> GitHub Project "Arcanos" (#1, el-ermitanho)
+#
+#   push a main (tareas.json o el script)  -> aplicar (upsert)
+#   pull request                           -> plan (solo muestra cambios)
+#   manual (Actions -> Run workflow)       -> exportar | plan | aplicar
+#
+# Secreto requerido: PROJECT_TOKEN = PAT clasico con scopes `project` y `repo`
+# (repo hace falta para editar titulo/cuerpo de issues, incluidas las privadas;
+#  sin el, usa sin_issues=true o quita el scope y solo se tocan drafts y campos).
+name: sync-project
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - tareas.json
+      - herramientas/**
+      - .github/workflows/sync-project.yml
+  pull_request:
+    paths:
+      - tareas.json
+      - herramientas/**
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "exportar (tablero -> artefacto tareas.json) | plan | aplicar"
+        type: choice
+        options: [plan, aplicar, exportar]
+        default: plan
+      sin_issues:
+        description: "No tocar titulo/cuerpo de issues reales"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-project
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pruebas del script (sin red)
+        run: python -m unittest discover -s herramientas -p "test_*.py" -v
+
+      - name: Elegir modo
+        id: modo
+        run: |
+          case "${{ github.event_name }}" in
+            workflow_dispatch) modo="${{ inputs.modo }}" ;;
+            pull_request)      modo="plan" ;;
+            *)                 modo="aplicar" ;;
+          esac
+          if [ "$modo" != "exportar" ] && [ ! -f tareas.json ]; then
+            echo "::notice::Aun no hay tareas.json. Corre el workflow a mano con modo=exportar."
+            modo="nada"
+          fi
+          echo "modo=$modo" >> "$GITHUB_OUTPUT"
+
+      - name: Sincronizar
+        if: steps.modo.outputs.modo != 'nada'
+        env:
+          GH_TOKEN: ${{ secrets.PROJECT_TOKEN }}
+          SIN_ISSUES: ${{ inputs.sin_issues && '--sin-issues' || '' }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Falta el secreto PROJECT_TOKEN (Settings -> Secrets -> Actions)."
+            exit 1
+          fi
+          mkdir -p exportado
+          python herramientas/sync_project.py "${{ steps.modo.outputs.modo }}" \
+            --tareas tareas.json --salida exportado/tareas.json $SIN_ISSUES
+
+      - name: Subir tareas.json exportado
+        if: steps.modo.outputs.modo == 'exportar'
+        uses: actions/upload-artifact@v4
+        with:
+          name: tareas-exportado
+          path: exportado/tareas.json
+          retention-days: 7
