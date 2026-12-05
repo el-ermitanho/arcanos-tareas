@@ -335,12 +335,21 @@
       "clave": "0-el-mazo-ota-implementar-pipeline-de-auto-actualizacion-pil",
       "title": "0 · El Mazo — OTA: implementar pipeline de auto-actualización (piloto 1 app)",
       "carta": "0 · El Mazo",
-      "status": "In Progress",
+      "status": "Done",
       "prioridad": "Media",
       "plataforma": "Android",
       "issue": null,
       "item": "PVTI_lAHOA2CL3s4BtqPZzhNN8rI",
-      "body": "Implementar el pipeline de auto-actualización OTA (piloto 1 app = El Mazo).\n\n**Estado:** In Progress\n**Avance:** diseño + código entregados (ota-el-mazo.zip); llave de release creada.\n**Siguiente:** cargar los 5 secretos → integrar apk.yml → push → reinstalación única en el celular.\n**Notas:** claude/actualizaciones-ota.md, claude/ota-guia-por-app.md"
+      "body": "Implementar el pipeline de auto-actualización OTA (piloto 1 app = El Mazo).\n\n**Estado:** Done (4 dic 2026)\n**Resultado:** OTA activo en las 9 apps Android (El Mazo, Los Enamorados, El Carro, El Emperador, La Emperatriz, La Luna, CodeLock, El Juicio, La Estrella): CI firma con llave propia por app, publica y hace upsert en versions.json; El Mazo actualiza a las demás. Validado: SHA, paquete, versionCode y firma.\n**Sigue en:** el-ermitanho/mazo-android#7 (reinstalar una vez + migrar datos).\n**Notas:** claude/actualizaciones-ota.md, claude/ota-guia-por-app.md"
+    },
+    {
+      "clave": "0-el-mazo-ota-reinstalar-apps-y-migrar-datos",
+      "title": "0 · El Mazo — OTA: reinstalar las apps una vez y migrar sus datos (migrar-apps.bat)",
+      "carta": "0 · El Mazo",
+      "status": "In Progress",
+      "prioridad": "Alta",
+      "plataforma": "Android",
+      "issue": "https://github.com/el-ermitanho/mazo-android/issues/7"
     },
     {
       "clave": "xviii-la-luna-conectar-al-project-por-token-ver-actividad-es",
