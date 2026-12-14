@@ -6,3 +6,7 @@ updates:
       interval: monthly
     commit-message:
       prefix: "CI"
+    # Un solo PR mensual con todas las acciones (evita decenas de PR sueltos).
+    groups:
+      acciones:
+        patterns: ["*"]
