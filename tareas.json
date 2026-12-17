@@ -49,12 +49,12 @@
       "clave": "xiv-la-templanza-revision-de-seguridad-donde-se-guarda-el-pa",
       "title": "XIV · La Templanza — revisión de seguridad: dónde se guarda el PAT de Azure",
       "carta": "XIV · La Templanza",
-      "status": "In Progress",
+      "status": "Done",
       "prioridad": "Alta",
       "plataforma": "Android",
       "issue": "https://github.com/el-ermitanho/templanza-android/issues/1",
       "item": "PVTI_lAHOA2CL3s4BtqPZzhMvTtg",
-      "body": "Revisión de seguridad del PAT de Azure DevOps que usa La Templanza.\n\n**Estado:** In Progress · **Prioridad:** Alta\n\n**Hecho (3 dic):** auditoría sobre e382a21 (0.3.1). El PAT se guarda bien: AES-GCM 256 con llave del Android Keystore, sin respaldo, nunca en registros ni intents. Hallazgo principal (Media): la app aceptaba cualquier servidor como organización y reutilizaba el PAT guardado al cambiarla. Parche `templanza-0.3.2-seguridad.patch`: solo dev.azure.com / *.visualstudio.com, PAT de nuevo al cambiar de organización, teclado de contraseña y registro que oculta tokens. 57 pruebas OK.\n\n**Siguiente:** `git am` del parche en C:\\Git\\templanza-android, push, compilar 0.3.2 y probar en el Motorola (organización falsa → error; cambiar organización → pide PAT; la real sigue conectando).\n\n**Nota:** `claude/seguridad/templanza-2026-12-03.md`"
+      "body": "Revisión de seguridad del PAT de Azure DevOps que usa La Templanza.\n\n**Estado:** Done ✅ (6 dic 2026) · **Prioridad:** Alta\n\n**Hecho (3 dic):** auditoría sobre e382a21 (0.3.1). El PAT se guarda bien: AES-GCM 256 con llave del Android Keystore, sin respaldo, nunca en registros ni intents. Hallazgo principal (Media): la app aceptaba cualquier servidor como organización y reutilizaba el PAT guardado al cambiarla. Parche `templanza-0.3.2-seguridad.patch`: solo dev.azure.com / *.visualstudio.com, PAT de nuevo al cambiar de organización, teclado de contraseña y registro que oculta tokens. 57 pruebas OK.\n\n**Resultado (6 dic):** revisión del PAT hecha (3 dic) y arreglo 0.3.2 aplicado; registro (logcat) tapado: PR #3 fusionado. Pendiente aparte: probar 0.3.2 en el Motorola (organización falsa → error; cambiar organización → pide PAT; la real sigue conectando).\n\n**Nota:** `claude/seguridad/templanza-2026-12-03.md`\n**Auditoría Ollama (6 dic):** claude/seguridad/templanza-ollama-2026-12-06.md"
     },
     {
       "clave": "xvii-la-estrella-probar-0-4-0-noche-con-audifonos-casco-en-l",
@@ -98,7 +98,7 @@
       "plataforma": "Android+Windows",
       "issue": "https://github.com/el-ermitanho/codelock-android/issues/1",
       "item": "PVTI_lAHOA2CL3s4BtqPZzhMvT5E",
-      "body": "git pull + compilar el banco «Pruebas desde cero» e instalar en el dispositivo.\n\n**Estado:** Todo · **Plataforma:** Android+Windows\n**Notas:** claude/codelock-libros.md, claude/pruebas-desde-cero.md"
+      "body": "git pull + compilar el banco «Pruebas desde cero» e instalar en el dispositivo.\n\n**Estado:** Todo · **Plataforma:** Android+Windows\n**Notas:** claude/codelock-libros.md, claude/pruebas-desde-cero.md\n\n**Hecho (6 dic):** auditoría formal de CodeLock (Android) hecha: claude/seguridad/codelock-2026-12-06.md. Pendientes de la auditoría en tarea aparte."
     },
     {
       "clave": "vi-los-enamorados-instalar-y-pulsar-vibrar-con-el-reloj",
@@ -109,7 +109,7 @@
       "plataforma": "Android",
       "issue": "https://github.com/el-ermitanho/los-enamorados-android/issues/1",
       "item": "PVTI_lAHOA2CL3s4BtqPZzhMvT7c",
-      "body": "Instalar y probar el botón «Vibrar» con el reloj (Wear).\n\n**Estado:** In Progress\n**Notas:** claude/los-enamorados.md"
+      "body": "Instalar y probar el botón «Vibrar» con el reloj (Wear).\n\n**Estado:** In Progress\n**Notas:** claude/los-enamorados.md\n\n**Hecho (6 dic):** auditoría formal sin hallazgos altos ni críticos (claude/seguridad/los-enamorados-2026-12-06.md). Pendientes de la auditoría en tarea aparte."
     },
     {
       "clave": "ii-la-sacerdotisa-probar-con-app-de-banco-write-secure-setti",
@@ -120,7 +120,7 @@
       "plataforma": "Android",
       "issue": "https://github.com/el-ermitanho/sacerdotisa/issues/1",
       "item": "PVTI_lAHOA2CL3s4BtqPZzhMvT8s",
-      "body": "Probar con una app de banco el permiso WRITE_SECURE_SETTINGS.\n\n**Estado:** In Progress"
+      "body": "Probar con una app de banco el permiso WRITE_SECURE_SETTINGS.\n\n**Estado:** In Progress\n\n**Hecho (6 dic):** auditoría formal hecha (claude/seguridad/sacerdotisa-2026-12-06.md). PR #2 fusionado: LanguageTool apagado por defecto, no lee campos sensibles y protege bancos colombianos.\n**Siguiente:** probar en el Motorola (LanguageTool apagado, campos PIN/teléfono, bancos)."
     },
     {
       "clave": "iii-la-emperatriz-probar-en-el-celular-fase-2-sincronizacion",
@@ -153,7 +153,7 @@
       "plataforma": "JS",
       "issue": "https://github.com/el-ermitanho/el-sol/issues/1",
       "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUDk",
-      "body": "Más flujos Maestro; integrar con El Mundo.\n\n**Estado:** Todo · **Plataforma:** JS"
+      "body": "Más flujos Maestro; integrar con El Mundo.\n\n**Estado:** Todo · **Plataforma:** JS\n\n**Hecho (6 dic):** PR #2 fusionado: clave de Gemini solo en almacenamiento seguro y Ollama como motor opcional (0.4.0). Pruebas y .vsix: ver tarea de pruebas manuales en VS Code."
     },
     {
       "clave": "xxi-el-mundo-docker-elmundo-emular-preparar-probar-con-el-tr",
@@ -208,7 +208,7 @@
       "plataforma": "VS Code",
       "issue": "https://github.com/el-ermitanho/justicia/issues/1",
       "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUMw",
-      "body": "Prueba real en el PC; reconstruir el .vsix con el ícono nuevo.\n\n**Estado:** Todo · **Plataforma:** VS Code"
+      "body": "Prueba real en el PC; reconstruir el .vsix con el ícono nuevo.\n\n**Estado:** Todo · **Plataforma:** VS Code\n\n**Hecho (6 dic):** PR #2 fusionado: clave de Gemini solo en almacenamiento seguro y Ollama como motor opcional (0.2.0).\n**Siguiente:** probar en VS Code (Gemini y Ollama) y regenerar/publicar el .vsix 0.2.0."
     },
     {
       "clave": "xx-el-juicio-medir-el-casco-t-com-con-la-app-y-revisar-el-re",
@@ -382,18 +382,188 @@
       "plataforma": "Otros",
       "issue": null,
       "item": "PVTI_lAHOA2CL3s4BtqPZzhNN8yg",
-      "body": "Decidir Codex / zen-PAL para delegar trabajo.\n\n**Estado:** Todo (draft)\n**Notas:** claude/auditoria-ia-delegacion.md"
+      "body": "Decidir Codex / zen-PAL para delegar trabajo.\n\n**Estado:** In Progress (draft)\n**Notas:** claude/auditoria-ia-delegacion.md\n**Avance (6 dic):** se adoptó Ollama local (`qwen3.5:4b`) para inventario/auditoría y subagentes de Sonnet para los arreglos. Sigue abierta la decisión sobre Codex / zen-PAL.\n**Notas:** claude/ollama-local.md"
     },
     {
       "clave": "v330-montar-ollama-ia-local-para-tareas-mecanicas",
       "title": "V330 — montar Ollama (IA local) para tareas mecánicas",
       "carta": "V330",
-      "status": "Todo",
+      "status": "Done",
       "prioridad": "Baja",
       "plataforma": "Windows",
       "issue": null,
       "item": "PVTI_lAHOA2CL3s4BtqPZzhNN81c",
-      "body": "Montar Ollama (IA local) en el portátil V330 para tareas mecánicas.\n\n**Estado:** Todo (draft) · **Plataforma:** Windows\n**Notas:** claude/inventario-equipos.md"
+      "body": "Montar Ollama (IA local) en el portátil V330 para tareas mecánicas.\n\n**Estado:** Done ✅ (6 dic 2026, draft) · **Plataforma:** Windows\n**Notas:** claude/inventario-equipos.md\n**Resultado:** Ollama local validado en el portátil desktop-3map4m5 (Lenovo V330) con `qwen3.5:4b`. Git configurado (usuario el-ermitanho, correo noreply, credenciales) y 21 repos clonados en C:\\Git.\n**Notas:** claude/ollama-local.md"
+    },
+    {
+      "clave": "seguridad-auditoria-de-los-21-repos-con-ollama-local-verific",
+      "title": "Seguridad — auditoría de los 21 repos con Ollama local + verificación de Claude",
+      "carta": "Seguridad",
+      "status": "Done",
+      "prioridad": "Alta",
+      "plataforma": "Otros",
+      "issue": null,
+      "body": "Auditar los 21 repos con Ollama local (`qwen3.5:4b` en el portátil) y verificar cada hallazgo con Claude.\n\n**Estado:** Done ✅ (6 dic 2026, draft)\n**Resultado:** 159 afirmaciones revisadas, 0 vulnerabilidades reales.\n**Notas:** claude/seguridad/arcanos-ollama-2026-12-06.md, claude/ollama-local.md"
+    },
+    {
+      "clave": "seguridad-auditorias-formales-de-ii-la-sacerdotisa-v-codeloc",
+      "title": "Seguridad — auditorías formales de II La Sacerdotisa, V CodeLock y VI Los Enamorados",
+      "carta": "Seguridad",
+      "status": "Done",
+      "prioridad": "Alta",
+      "plataforma": "Android",
+      "issue": null,
+      "body": "Auditorías formales de La Sacerdotisa (accesibilidad, ventana sobre otras apps), CodeLock (Android) y Los Enamorados (Bluetooth, datos de salud).\n\n**Estado:** Done ✅ (6 dic 2026, draft) · **Plataforma:** Android\n**Resultado:** Los Enamorados sin hallazgos altos ni críticos; las medias quedan en tareas aparte.\n**Notas:** claude/seguridad/sacerdotisa-2026-12-06.md, claude/seguridad/codelock-2026-12-06.md, claude/seguridad/los-enamorados-2026-12-06.md"
+    },
+    {
+      "clave": "seguridad-registro-kt-comun-tapa-secretos-por-valor-en-12-ap",
+      "title": "Seguridad — Registro.kt común tapa secretos por valor en 12 apps",
+      "carta": "Seguridad",
+      "status": "Done",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": null,
+      "body": "Registro común (`Registro.kt`) que tapa secretos por valor en 12 apps.\n\n**Estado:** Done ✅ (6 dic 2026, draft) · **Plataforma:** Android\n**Resultado:** PR fusionados en las 12 apps."
+    },
+    {
+      "clave": "seguridad-acciones-de-github-fijadas-por-sha-dependabot-en-1",
+      "title": "Seguridad — acciones de GitHub fijadas por SHA + Dependabot en 11 repos",
+      "carta": "Seguridad",
+      "status": "Done",
+      "prioridad": "Media",
+      "plataforma": "CI",
+      "issue": null,
+      "body": "Fijar las acciones de GitHub por SHA y activar Dependabot en 11 repos.\n\n**Estado:** Done ✅ (6 dic 2026, draft) · **Plataforma:** CI\n**Resultado:** PR fusionados. Siguiente: revisar los PR que abrió Dependabot (tarea aparte)."
+    },
+    {
+      "clave": "seguridad-dependabot-revisar-y-agrupar-los-50-pr-de-saltos-m",
+      "title": "Seguridad — Dependabot: revisar y agrupar los ~50 PR de saltos mayores",
+      "carta": "Seguridad",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "CI",
+      "issue": null,
+      "body": "Revisar y agrupar los ~50 PR de Dependabot. Saltos mayores de acciones: checkout→7, setup-java→6, setup-gradle→6, upload-artifact→7, action-gh-release→3, setup-node→7, setup-python→7.\n\n**Estado:** Todo (draft) · **Plataforma:** CI\n**Siguiente:** un PR por repo con CI en verde; añadir `groups` a dependabot.yml para que no vuelvan sueltos."
+    },
+    {
+      "clave": "seguridad-quitar-migracion-importar-de-8-apps",
+      "title": "Seguridad — quitar Migracion.importar de 8 apps",
+      "carta": "Seguridad",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": null,
+      "body": "Quitar `Migracion.importar` (ya cumplió su función tras la OTA) de 8 apps: audionovel-android, codelock, el-carro, emperador, emperatriz, la-luna, los-enamorados, miccheck.\n\n**Estado:** Todo (draft) · **Plataforma:** Android\n**Siguiente:** un PR por repo; comprobar antes que ya se migraron los datos (mazo-android#7)."
+    },
+    {
+      "clave": "vi-los-enamorados-validar-lecturas-de-salud-borrar-lecturas",
+      "title": "VI · Los Enamorados — validar lecturas de salud, «borrar lecturas» e identidad del reloj",
+      "carta": "VI · Los Enamorados",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": null,
+      "body": "Pendientes de la auditoría del 6 dic (2 medias): validar las lecturas de salud (rango, fecha, suma), añadir «borrar lecturas» y reforzar la identidad del reloj más allá de la MAC.\n\n**Estado:** Todo (draft) · **Plataforma:** Android\n**Notas:** claude/seguridad/los-enamorados-2026-12-06.md"
+    },
+    {
+      "clave": "ii-la-sacerdotisa-validar-sugerencias-de-gemini-y-apagarse-a",
+      "title": "II · La Sacerdotisa — validar sugerencias de Gemini y apagarse al reactivarse en un banco",
+      "carta": "II · La Sacerdotisa",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": null,
+      "body": "Pendientes de la auditoría del 6 dic: validar las sugerencias de Gemini (inyección de instrucciones; «Corregir todo» sin vista previa) y que la app se apague también al reactivarse dentro de un banco.\n\n**Estado:** Todo (draft) · **Plataforma:** Android\n**Notas:** claude/seguridad/sacerdotisa-2026-12-06.md"
+    },
+    {
+      "clave": "v-codelock-topes-y-seguridad-al-importar-preguntas-allowback",
+      "title": "V · CodeLock — topes y seguridad al importar preguntas; allowBackup=false",
+      "carta": "V · CodeLock",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": null,
+      "body": "Pendientes de la auditoría del 6 dic: topes al importar preguntas, importar fuera del hilo principal, poder borrar preguntas importadas, mostrar el dominio del enlace y `allowBackup=false`.\n\n**Estado:** Todo (draft) · **Plataforma:** Android\n**Notas:** claude/seguridad/codelock-2026-12-06.md"
+    },
+    {
+      "clave": "seguridad-registro-de-las-apps-en-filesdir-en-vez-de-almacen",
+      "title": "Seguridad — registro de las apps en filesDir en vez de almacenamiento externo (Android 8-10)",
+      "carta": "Seguridad",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": null,
+      "body": "Guardar el registro de las apps en `filesDir` y no en almacenamiento externo (legible por otras apps en Android 8-10).\n\n**Estado:** Todo (draft) · **Plataforma:** Android\n**Siguiente:** cambiar la ruta en `Registro.kt` y propagar a las 12 apps."
+    },
+    {
+      "clave": "seguridad-debug-keystore-versionado-en-5-repos-publicos-deci",
+      "title": "Seguridad — debug.keystore versionado en 5 repos públicos: decidir qué hacer",
+      "carta": "Seguridad",
+      "status": "Todo",
+      "prioridad": "Media",
+      "plataforma": "Android",
+      "issue": null,
+      "body": "`debug.keystore` está versionado en 5 repos públicos (el-carro, emperatriz, la-luna, los-enamorados, mazo).\n\n**Estado:** Todo (draft) · **Plataforma:** Android\n**Siguiente:** confirmar con `apksigner verify --print-certs` qué llave tienen las apps instaladas y decidir (quitarlo del repo y/o rotar la llave)."
+    },
+    {
+      "clave": "pruebas-manuales-sacerdotisa-en-el-motorola-la-justicia-y-el",
+      "title": "Pruebas manuales — Sacerdotisa en el Motorola; La Justicia y El Sol en VS Code; publicar .vsix",
+      "carta": "Pruebas manuales",
+      "status": "Todo",
+      "prioridad": "Alta",
+      "plataforma": "Otros",
+      "issue": null,
+      "body": "Pruebas que solo puede hacer el usuario:\n- II La Sacerdotisa en el Motorola: LanguageTool apagado, campos PIN/teléfono, bancos.\n- XI La Justicia y XIX El Sol en VS Code: Gemini y Ollama.\n- Regenerar y publicar los .vsix (La Justicia 0.2.0, El Sol 0.4.0).\n\n**Estado:** Todo (draft)"
+    },
+    {
+      "clave": "i-el-mago-probar-protocolo-2-en-el-pc-real-y-con-el-motorola",
+      "title": "I · El Mago — probar protocolo 2 en el PC real y con el Motorola; emparejar de nuevo",
+      "carta": "I · El Mago",
+      "status": "Todo",
+      "prioridad": "Alta",
+      "plataforma": "Android+Windows",
+      "issue": null,
+      "body": "Probar el protocolo 2 en el PC real (`PruebaCaja.ps1`) y con el Motorola, y volver a emparejar.\n\n**Estado:** Todo (draft) · **Plataforma:** Android+Windows\n**Notas:** claude/seguridad/el-mago-2026-11-26.md"
+    },
+    {
+      "clave": "xvii-la-estrella-hacer-publicos-los-repos-activar-secret-sca",
+      "title": "XVII · La Estrella — hacer públicos los repos, activar Secret scanning y Push protection",
+      "carta": "XVII · La Estrella",
+      "status": "Todo",
+      "prioridad": "Alta",
+      "plataforma": "Otros",
+      "issue": null,
+      "body": "El usuario cambia la visibilidad de los repos a públicos; luego activar Secret scanning y Push protection y probar A4 con Gemini real. Después, cambiar La Estrella en el catálogo de `privado: true` a su repo.\n\n**Estado:** Todo (draft)\n**Notas:** claude/la-estrella.md, claude/seguridad/la-estrella-publicar-2026-12-06.md"
+    },
+    {
+      "clave": "portatil-limpiar-templanza-android-bundle-y-archivos-stale-d",
+      "title": "Portátil — limpiar templanza-android.bundle y archivos stale-* dentro de .git",
+      "carta": "Portátil",
+      "status": "Todo",
+      "prioridad": "Baja",
+      "plataforma": "Windows",
+      "issue": null,
+      "body": "Borrar `C:\\Git\\templanza-android.bundle` y los archivos `stale-*` / `tqfaRQQ` dentro de `.git`.\n\n**Estado:** Todo (draft) · **Plataforma:** Windows"
+    },
+    {
+      "clave": "herramientas-ia-opcional-repetir-el-inventario-con-ollama-tr",
+      "title": "Herramientas IA — opcional: repetir el inventario con Ollama tras cambios grandes",
+      "carta": "Herramientas IA",
+      "status": "Todo",
+      "prioridad": "Baja",
+      "plataforma": "Otros",
+      "issue": null,
+      "body": "Repetir el inventario con Ollama después de cambios grandes: `C:\\Git\\arcanos-auditoria\\2-auditar-con-ollama.bat -Solo <repo>`.\n\n**Estado:** Todo (draft)\n**Notas:** claude/ollama-local.md"
+    },
+    {
+      "clave": "xiv-la-templanza-opcional-pedir-huella-bloqueo-antes-de-usar",
+      "title": "XIV · La Templanza — opcional: pedir huella/bloqueo antes de usar el token (BiometricPrompt)",
+      "carta": "XIV · La Templanza",
+      "status": "Todo",
+      "prioridad": "Baja",
+      "plataforma": "Android",
+      "issue": null,
+      "body": "Pedir huella o bloqueo de pantalla (BiometricPrompt) antes de usar el token guardado.\n\n**Estado:** Todo (draft) · **Plataforma:** Android"
     }
   ]
 }
