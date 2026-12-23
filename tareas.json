@@ -564,6 +564,16 @@
       "plataforma": "Android",
       "issue": null,
       "body": "Pedir huella o bloqueo de pantalla (BiometricPrompt) antes de usar el token guardado.\n\n**Estado:** Todo (draft) · **Plataforma:** Android"
+    },
+    {
+      "clave": "i-el-mago-poner-el-pc-en-la-misma-red-del-celular-o-soportar",
+      "title": "I · El Mago — poner el PC en la misma red del celular (cable al router) o soportar conexión por USB",
+      "carta": "I · El Mago",
+      "status": "Todo",
+      "prioridad": "Alta",
+      "plataforma": "Android+Windows",
+      "issue": null,
+      "body": "Bloquea el emparejamiento: el PC recibe internet por USB desde otro celular y El Mago solo conecta por Wi-Fi, así que el Motorola no llega al PC.\n\n**Estado:** Todo (draft) · **Plataforma:** Android+Windows · **Prioridad:** Alta\n**Opción A:** conectar el PC al router por cable (o con un adaptador Wi-Fi USB), correr `windows\\Instalar.bat` y emparejar con el QR.\n**Opción B:** PR para que la app también conecte por la red USB (solo sirve al celular enchufado al PC).\n**Revisar también (23 dic):** El Mago no estaba abierto tras reiniciar el PC, aunque tiene acceso directo en Inicio.\n**Siguiente:** elegir A o B."
     }
   ]
 }
