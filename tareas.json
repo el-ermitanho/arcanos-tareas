@@ -208,7 +208,7 @@
       "plataforma": "VS Code",
       "issue": "https://github.com/el-ermitanho/justicia/issues/1",
       "item": "PVTI_lAHOA2CL3s4BtqPZzhMvUMw",
-      "body": "Prueba real en el PC; reconstruir el .vsix con el ícono nuevo.\n\n**Estado:** Todo · **Plataforma:** VS Code\n\n**Hecho (6 dic):** PR #2 fusionado: clave de Gemini solo en almacenamiento seguro y Ollama como motor opcional (0.2.0).\n**Siguiente:** probar en VS Code (Gemini y Ollama) y regenerar/publicar el .vsix 0.2.0."
+      "body": "Prueba real en el PC; reconstruir el .vsix con el ícono nuevo.\n\n**Estado:** Todo · **Plataforma:** VS Code\n\n**Hecho (6 dic):** PR #2 fusionado: clave de Gemini solo en almacenamiento seguro y Ollama como motor opcional (0.2.0).\n\n**Hecho (14 dic):** `.vsix` 0.3.0 reconstruido con el ícono nuevo.\n**Siguiente:** probarlo en VS Code (Gemini y Ollama) y publicarlo."
     },
     {
       "clave": "xx-el-juicio-medir-el-casco-t-com-con-la-app-y-revisar-el-re",
@@ -346,7 +346,7 @@
       "clave": "0-el-mazo-ota-reinstalar-apps-y-migrar-datos",
       "title": "0 · El Mazo — OTA: reinstalar las apps una vez y migrar sus datos (migrar-apps.bat)",
       "carta": "0 · El Mazo",
-      "status": "In Progress",
+      "status": "Done",
       "prioridad": "Alta",
       "plataforma": "Android",
       "issue": "https://github.com/el-ermitanho/mazo-android/issues/7"
@@ -439,71 +439,71 @@
       "clave": "seguridad-dependabot-revisar-y-agrupar-los-50-pr-de-saltos-m",
       "title": "Seguridad — Dependabot: revisar y agrupar los ~50 PR de saltos mayores",
       "carta": "Seguridad",
-      "status": "Todo",
+      "status": "In Progress",
       "prioridad": "Media",
       "plataforma": "CI",
       "issue": null,
-      "body": "Revisar y agrupar los ~50 PR de Dependabot. Saltos mayores de acciones: checkout→7, setup-java→6, setup-gradle→6, upload-artifact→7, action-gh-release→3, setup-node→7, setup-python→7.\n\n**Estado:** Todo (draft) · **Plataforma:** CI\n**Siguiente:** un PR por repo con CI en verde; añadir `groups` a dependabot.yml para que no vuelvan sueltos."
+      "body": "Revisar y agrupar los ~50 PR de Dependabot. Saltos mayores de acciones: checkout→7, setup-java→6, setup-gradle→6, upload-artifact→7, action-gh-release→3, setup-node→7, setup-python→7.\n\n**Estado:** In Progress (draft) · **Plataforma:** CI\n\n**Hecho:** `groups` en 14 repos; los PR sueltos quedaron agrupados.\n**Siguiente:** revisar los 11 PR agrupados abiertos (22 dic) y añadir `groups` en sacerdotisa y templanza-android."
     },
     {
       "clave": "seguridad-quitar-migracion-importar-de-8-apps",
       "title": "Seguridad — quitar Migracion.importar de 8 apps",
       "carta": "Seguridad",
-      "status": "Todo",
+      "status": "Done",
       "prioridad": "Media",
       "plataforma": "Android",
       "issue": null,
-      "body": "Quitar `Migracion.importar` (ya cumplió su función tras la OTA) de 8 apps: audionovel-android, codelock, el-carro, emperador, emperatriz, la-luna, los-enamorados, miccheck.\n\n**Estado:** Todo (draft) · **Plataforma:** Android\n**Siguiente:** un PR por repo; comprobar antes que ya se migraron los datos (mazo-android#7)."
+      "body": "Quitar `Migracion.importar` (ya cumplió su función tras la OTA) de 8 apps: audionovel-android, codelock, el-carro, emperador, emperatriz, la-luna, los-enamorados, miccheck.\n\n**Estado:** Done (draft) · **Plataforma:** Android\n\n**Hecho (17 dic):** los PR «limpieza del 14 dic» quitaron el importador; ya no aparece en ningún repo."
     },
     {
       "clave": "vi-los-enamorados-validar-lecturas-de-salud-borrar-lecturas",
       "title": "VI · Los Enamorados — validar lecturas de salud, «borrar lecturas» e identidad del reloj",
       "carta": "VI · Los Enamorados",
-      "status": "Todo",
+      "status": "In Progress",
       "prioridad": "Media",
       "plataforma": "Android",
       "issue": null,
-      "body": "Pendientes de la auditoría del 6 dic (2 medias): validar las lecturas de salud (rango, fecha, suma), añadir «borrar lecturas» y reforzar la identidad del reloj más allá de la MAC.\n\n**Estado:** Todo (draft) · **Plataforma:** Android\n**Notas:** claude/seguridad/los-enamorados-2026-12-06.md"
+      "body": "Pendientes de la auditoría del 6 dic (2 medias): validar las lecturas de salud (rango, fecha, suma), añadir «borrar lecturas» y reforzar la identidad del reloj más allá de la MAC.\n\n**Estado:** In Progress (draft) · **Plataforma:** Android\n**Notas:** claude/seguridad/los-enamorados-2026-12-06.md\n\n**Hecho (17 dic):** los-enamorados-android PR #11 fusionado: validación de las lecturas y «Borrar mediciones guardadas».\n**Siguiente:** identidad del reloj más allá de la MAC (H1); hay que probarlo con el reloj real."
     },
     {
       "clave": "ii-la-sacerdotisa-validar-sugerencias-de-gemini-y-apagarse-a",
       "title": "II · La Sacerdotisa — validar sugerencias de Gemini y apagarse al reactivarse en un banco",
       "carta": "II · La Sacerdotisa",
-      "status": "Todo",
+      "status": "Done",
       "prioridad": "Media",
       "plataforma": "Android",
       "issue": null,
-      "body": "Pendientes de la auditoría del 6 dic: validar las sugerencias de Gemini (inyección de instrucciones; «Corregir todo» sin vista previa) y que la app se apague también al reactivarse dentro de un banco.\n\n**Estado:** Todo (draft) · **Plataforma:** Android\n**Notas:** claude/seguridad/sacerdotisa-2026-12-06.md"
+      "body": "Pendientes de la auditoría del 6 dic: validar las sugerencias de Gemini (inyección de instrucciones; «Corregir todo» sin vista previa) y que la app se apague también al reactivarse dentro de un banco.\n\n**Estado:** Done (draft) · **Plataforma:** Android\n**Notas:** claude/seguridad/sacerdotisa-2026-12-06.md\n\n**Hecho (17 dic):** sacerdotisa PR #4 fusionado (validador de sugerencias, vista previa en «Corregir todo», se apaga al reactivarse en un banco). La prueba en el Motorola sigue en la tarea de la app de banco."
     },
     {
       "clave": "v-codelock-topes-y-seguridad-al-importar-preguntas-allowback",
       "title": "V · CodeLock — topes y seguridad al importar preguntas; allowBackup=false",
       "carta": "V · CodeLock",
-      "status": "Todo",
+      "status": "Done",
       "prioridad": "Media",
       "plataforma": "Android",
       "issue": null,
-      "body": "Pendientes de la auditoría del 6 dic: topes al importar preguntas, importar fuera del hilo principal, poder borrar preguntas importadas, mostrar el dominio del enlace y `allowBackup=false`.\n\n**Estado:** Todo (draft) · **Plataforma:** Android\n**Notas:** claude/seguridad/codelock-2026-12-06.md"
+      "body": "Pendientes de la auditoría del 6 dic: topes al importar preguntas, importar fuera del hilo principal, poder borrar preguntas importadas, mostrar el dominio del enlace y `allowBackup=false`.\n\n**Estado:** Done (draft) · **Plataforma:** Android\n**Notas:** claude/seguridad/codelock-2026-12-06.md\n\n**Hecho (17 dic):** codelock-android PR #11 fusionado (topes, importar fuera del hilo principal, borrar preguntas, dominio del enlace, `allowBackup=false`). Falta probarlo a mano en el celular."
     },
     {
       "clave": "seguridad-registro-de-las-apps-en-filesdir-en-vez-de-almacen",
       "title": "Seguridad — registro de las apps en filesDir en vez de almacenamiento externo (Android 8-10)",
       "carta": "Seguridad",
-      "status": "Todo",
+      "status": "Done",
       "prioridad": "Media",
       "plataforma": "Android",
       "issue": null,
-      "body": "Guardar el registro de las apps en `filesDir` y no en almacenamiento externo (legible por otras apps en Android 8-10).\n\n**Estado:** Todo (draft) · **Plataforma:** Android\n**Siguiente:** cambiar la ruta en `Registro.kt` y propagar a las 12 apps."
+      "body": "Guardar el registro de las apps en `filesDir` y no en almacenamiento externo (legible por otras apps en Android 8-10).\n\n**Estado:** Done (draft) · **Plataforma:** Android\n\n**Hecho (17 dic):** todas las apps guardan el registro en `filesDir` y borran la carpeta externa vieja."
     },
     {
       "clave": "seguridad-debug-keystore-versionado-en-5-repos-publicos-deci",
       "title": "Seguridad — debug.keystore versionado en 5 repos públicos: decidir qué hacer",
       "carta": "Seguridad",
-      "status": "Todo",
+      "status": "Done",
       "prioridad": "Media",
       "plataforma": "Android",
       "issue": null,
-      "body": "`debug.keystore` está versionado en 5 repos públicos (el-carro, emperatriz, la-luna, los-enamorados, mazo).\n\n**Estado:** Todo (draft) · **Plataforma:** Android\n**Siguiente:** confirmar con `apksigner verify --print-certs` qué llave tienen las apps instaladas y decidir (quitarlo del repo y/o rotar la llave)."
+      "body": "`debug.keystore` está versionado en 5 repos públicos (el-carro, emperatriz, la-luna, los-enamorados, mazo).\n\n**Estado:** Done (draft) · **Plataforma:** Android\n\n**Hecho (17 dic):** la llave salió de los 5 repos. Sigue en el historial de git, pero las versiones publicadas se firman con otra llave (secreto del CI)."
     },
     {
       "clave": "pruebas-manuales-sacerdotisa-en-el-motorola-la-justicia-y-el",
@@ -513,7 +513,7 @@
       "prioridad": "Alta",
       "plataforma": "Otros",
       "issue": null,
-      "body": "Pruebas que solo puede hacer el usuario:\n- II La Sacerdotisa en el Motorola: LanguageTool apagado, campos PIN/teléfono, bancos.\n- XI La Justicia y XIX El Sol en VS Code: Gemini y Ollama.\n- Regenerar y publicar los .vsix (La Justicia 0.2.0, El Sol 0.4.0).\n\n**Estado:** Todo (draft)"
+      "body": "Pruebas que solo puede hacer el usuario:\n- II La Sacerdotisa en el Motorola: LanguageTool apagado, campos PIN/teléfono, bancos.\n- XI La Justicia y XIX El Sol en VS Code: Gemini y Ollama.\n- Publicar los .vsix (La Justicia 0.3.0, El Sol 0.4.0).\n\n**Estado:** Todo (draft)\n\n**Hecho (22 dic):** los dos `.vsix` ya están en `dist/` de cada repo. Falta probarlos y publicarlos."
     },
     {
       "clave": "i-el-mago-probar-protocolo-2-en-el-pc-real-y-con-el-motorola",
@@ -539,11 +539,11 @@
       "clave": "portatil-limpiar-templanza-android-bundle-y-archivos-stale-d",
       "title": "Portátil — limpiar templanza-android.bundle y archivos stale-* dentro de .git",
       "carta": "Portátil",
-      "status": "Todo",
+      "status": "Done",
       "prioridad": "Baja",
       "plataforma": "Windows",
       "issue": null,
-      "body": "Borrar `C:\\Git\\templanza-android.bundle` y los archivos `stale-*` / `tqfaRQQ` dentro de `.git`.\n\n**Estado:** Todo (draft) · **Plataforma:** Windows"
+      "body": "Borrar `C:\\Git\\templanza-android.bundle` y los archivos `stale-*` / `tqfaRQQ` dentro de `.git`.\n\n**Estado:** Done (draft) · **Plataforma:** Windows\n\n**Hecho (comprobado el 22 dic):** ya no quedan el bundle ni los archivos `stale-*` / `tqfaRQQ`."
     },
     {
       "clave": "herramientas-ia-opcional-repetir-el-inventario-con-ollama-tr",
