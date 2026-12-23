@@ -439,11 +439,11 @@
       "clave": "seguridad-dependabot-revisar-y-agrupar-los-50-pr-de-saltos-m",
       "title": "Seguridad — Dependabot: revisar y agrupar los ~50 PR de saltos mayores",
       "carta": "Seguridad",
-      "status": "In Progress",
+      "status": "Done",
       "prioridad": "Media",
       "plataforma": "CI",
       "issue": null,
-      "body": "Revisar y agrupar los ~50 PR de Dependabot. Saltos mayores de acciones: checkout→7, setup-java→6, setup-gradle→6, upload-artifact→7, action-gh-release→3, setup-node→7, setup-python→7.\n\n**Estado:** In Progress (draft) · **Plataforma:** CI\n\n**Hecho:** `groups` en 14 repos; los PR sueltos quedaron agrupados.\n**Siguiente:** revisar los 11 PR agrupados abiertos (22 dic) y añadir `groups` en sacerdotisa y templanza-android."
+      "body": "Revisar y agrupar los ~50 PR de Dependabot. Saltos mayores de acciones: checkout→7, setup-java→6, setup-gradle→6, upload-artifact→7, action-gh-release→3, setup-node→7, setup-python→7.\n\n**Estado:** Done (draft) · **Plataforma:** CI\n\n**Hecho (22 dic):** fusionados los 11 PR agrupados que estaban abiertos, con el CI de `main` en verde, y `groups` añadido en sacerdotisa y templanza-android."
     },
     {
       "clave": "seguridad-quitar-migracion-importar-de-8-apps",
