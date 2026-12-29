@@ -58,14 +58,14 @@
     },
     {
       "clave": "xvii-la-estrella-probar-0-4-0-noche-con-audifonos-casco-en-l",
-      "title": "XVII · La Estrella — probar 0.4.0: noche con audífonos / casco en la moto",
+      "title": "XVII · La Estrella — probar 0.7.0: noche con audífonos / casco en la moto",
       "carta": "XVII · La Estrella",
       "status": "In Progress",
       "prioridad": "Alta",
       "plataforma": "Android",
       "issue": "https://github.com/el-ermitanho/audionovel-android/issues/1",
       "item": "PVTI_lAHOA2CL3s4BtqPZzhMvTv8",
-      "body": "Probar la 0.4.0 en uso real: de noche, con audífonos / casco en la moto.\n\n**Estado:** In Progress · **Prioridad:** Alta\n**Siguiente:** sesión de prueba nocturna y anotar fallos.\n**Notas:** claude/la-estrella.md"
+      "body": "Probar la 0.7.0 en uso real: de noche, con audífonos / casco en la moto.\n\n**Estado:** In Progress · **Prioridad:** Alta\n**Siguiente:** sesión de prueba nocturna y anotar fallos.\n**Notas:** claude/la-estrella.md"
     },
     {
       "clave": "xiv-la-templanza-pat-real-outlook-sincronizado",
